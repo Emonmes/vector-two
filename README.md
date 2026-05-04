@@ -1,0 +1,1 @@
+codigo para alternar vetores e reverter caracteres
